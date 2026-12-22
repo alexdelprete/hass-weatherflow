@@ -1,0 +1,33 @@
+{
+    "config": {
+        "abort": {
+            "unique_id": "Diese WeatherFlow-Station ist bereits eingerichtet."
+        },
+        "error": {
+            "wrong_station_id": "Die eingegebene Stations-ID ist ungültig.",
+            "invalid_data": "WeatherFlow hat ungültige Daten zurückgegeben.",
+            "wrong_token": "Das eingegebene API-Token ist ungültig.",
+            "bad_request": "Beim Abrufen der Daten ist ein unbekannter Fehler aufgetreten."
+        },
+        "step": {
+            "user": {
+                "description": "WeatherFlow-Station einrichten",
+                "title": "WeatherFlow",
+                "data": {
+                    "station_id": "Stations-ID",
+                    "api_token": "Persönliches API-Token"
+                }
+            }
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "interval_observation": "Intervall für Sensordaten in Minuten (Standard 2 min)",
+                    "interval_forecast": "Intervall für Vorhersagen in Minuten (Standard 30 min)"
+                }
+            }
+        }
+    }
+}
